@@ -1,0 +1,8 @@
+node_modules/
+.scannerwork/
+coverage/
+/lcov.info
+.env
+.env.*
+*.pem
+*.key
