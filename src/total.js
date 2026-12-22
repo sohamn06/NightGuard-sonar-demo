@@ -1,4 +1,4 @@
 export function total(price, tax) {
-  const unusedDiscount = 5;
+  price = price;
   return price + tax;
 }

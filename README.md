@@ -1,6 +1,6 @@
 # NightGuard SonarQube demo
 
-This independent baseline intentionally contains one unused local constant in `src/total.js` on line 2. The expected finding is `javascript:S1481`. The function should still return price plus tax; the tests assert behavior rather than the presence of the defect.
+This independent baseline intentionally assigns the `price` parameter to itself in `src/total.js` on line 2. The expected finding is `javascript:S1656` (Variables should not be self-assigned), enabled in the project's Sonar way core JavaScript profile. The function should still return price plus tax; the tests assert behavior rather than the presence of the defect.
 
 Use Node.js 24. No dependencies or credentials are needed for local tests:
 
